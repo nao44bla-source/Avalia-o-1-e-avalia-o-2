@@ -1,0 +1,60 @@
+Algoritmo "av"
+Var
+atividade: inteiro
+notas: vetor[1..8] de real
+bimestres: vetor[1..4] de real
+semestre1, semestre2, mediaFinal: real
+   i: inteiro
+celsius:real
+
+fahrenheit:real
+kelvin:real
+
+
+Inicio
+escreval("Seelecione a  atiidadde")
+escreval("atviidade 01: ")
+escreval("atviidade 02: ")
+leia(atividade)
+
+escolha (atividade)
+caso 1
+para i de 1 ate 8 faca
+      escreva("Digite a nota ", i, ": ")
+      leia(notas[i])
+   fimpara
+
+
+bimestres[1] := (notas[1] + notas[2]) / 2
+bimestres[2] := (notas[3] + notas[4]) / 2
+bimestres[3] := (notas[5] + notas[6]) / 2
+bimestres[4] := (notas[7] + notas[8]) / 2
+
+semestre1 := (bimestres[1] + bimestres[2]) / 2
+semestre2 := (bimestres[3] + bimestres[4]) / 2
+mediaFinal := (semestre1 + semestre2) /2
+
+escreval("1º Bimestre: ", bimestres[1])
+escreval("2º Bimestre: ", bimestres[2])
+escreval("1º Semestre: ", semestre1)
+escreval("--------------------------")
+escreval("3º Bimestre: ", bimestres[3])
+escreval("4º Bimestre: ", bimestres[4])
+escreval("2º Semestre: ", semestre2)
+escreval("Média Final: ", mediaFinal)
+caso 2
+escreval("informe a temperatura em celsius")
+leia(celsius)
+fahrenheit <- (celsius * 9 / 5) + 32
+kelvin <- celsius + 273.15
+escreval("a temperatura em fahrenheit ",fahrenheit )
+escreval("a temperatura em kelvin ",kelvin)
+
+
+
+
+
+outrocaso
+escreva("Selecione a atividade 1 ou 2")
+fimescolha
+Fimalgoritmo
